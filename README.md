@@ -188,4 +188,5 @@ async function insertFood() {
 ## メモ
 - useRuntimeConfigは`composable`など特定ディレクトリに自動で読み込まれる。
 - `useSupabase.ts`では、runtimeConfigからキーを取得してきて、それを用いて認証済みクライアントを作る。基本このやり方で良さそう。
+  - このクライアントに、`from.select`などが含まれている。
 - JSONで戻ってくるAIのレスポンスも、想定して型を作っておかないといけない。
